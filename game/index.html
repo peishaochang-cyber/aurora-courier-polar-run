@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Courier: Polar Night Run</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #050b1d; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center;
+          background: radial-gradient(120% 90% at 50% 0%, #10224d 0%, #050b1d 70%); }
+  canvas { width: min(100vw, 160vh); height: min(62.5vw, 100vh); display: block;
+           box-shadow: 0 0 80px rgba(20, 80, 120, .55); background: #07122e; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="sky" width="1280" height="800"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
